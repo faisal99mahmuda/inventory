@@ -24,7 +24,7 @@ Proyek praktikum mata kuliah **Praktek Pemrograman WEB II** — Politeknik Bisni
 2. Jalankan **Apache** dan **MySQL** di XAMPP Control Panel
 3. Buka `http://localhost/phpmyadmin`, lalu impor file `database/db_inventorybrg.sql`
 4. Buka `http://localhost/inventory`
-
+ 
 ## Fitur (Pertemuan 11)
 
 - Tambah data barang dengan validasi server-side
