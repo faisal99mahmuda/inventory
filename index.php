@@ -42,7 +42,7 @@ require __DIR__ . '/includes/header.php';
             <div class="stat-value"><?= angka($totalKategori) ?></div>
         </div>
     </div>
-    <div class="stat-card">
+    <div class="stat-card"> 
         <div class="stat-icon amber">📦</div>
         <div>
             <div class="stat-label">Total Stok (unit)</div>
