@@ -75,3 +75,23 @@ function pesanError(array $errors, string $field): string
     }
     return '<div class="invalid-feedback">' . e($errors[$field]) . '</div>';
 }
+// =====================================================
+// Tambahan pertemuan 12
+// =====================================================
+
+// Mengambil satu parameter dari alamat URL ($_GET) sebagai teks yang sudah di-trim.
+// Jika parameter tidak ada atau bukan teks (misalnya array), hasilnya ''.
+// Contoh: index.php?cari=pulpen  ->  inputGet('cari') menghasilkan 'pulpen'
+function inputGet(string $nama): string
+{
+    $nilai = $_GET[$nama] ?? '';
+    return is_string($nilai) ? trim($nilai) : '';
+}
+
+// Membuat alamat halaman tertentu dengan tetap membawa parameter pencarian & filter.
+// Contoh: urlHalaman(3, ['cari' => 'kertas'])  ->  '?cari=kertas&hal=3'
+function urlHalaman(int $hal, array $parameter): string
+{
+    $parameter['hal'] = $hal;
+    return '?' . http_build_query($parameter);
+}

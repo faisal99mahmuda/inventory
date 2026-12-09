@@ -207,3 +207,48 @@ body {
     .form-grid { grid-template-columns: 1fr; }
     .card-header { flex-wrap: wrap; gap: 10px; }
 }
+/* =====================================================
+   Tambahan pertemuan 12 — tombol hapus, pencarian, pagination
+   ===================================================== */
+
+/* ---------- Teks pendek tidak boleh terpotong ke baris baru ---------- */
+.code, .btn, .table td.text-right { white-space: nowrap; }
+
+/* ---------- Kolom Aksi & tombol hapus ---------- */
+.aksi { display: flex; align-items: center; gap: 6px; }
+.form-hapus { margin: 0; }
+.btn-danger { background: var(--danger); color: #fff; }
+.btn-danger:hover { background: #a9432e; }
+
+/* ---------- Toolbar pencarian & filter ---------- */
+.toolbar {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+    padding: 16px 20px; border-bottom: 1px solid var(--border); background: #fbfcfd;
+}
+.toolbar .form-control { width: auto; }
+.toolbar .input-cari { flex: 1; min-width: 220px; }
+.info-hasil {
+    padding: 12px 20px; border-bottom: 1px solid var(--border);
+    font-size: 13px; color: var(--muted);
+}
+
+/* ---------- Pagination ---------- */
+.pagination-wrap {
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 10px;
+    padding: 14px 20px; border-top: 1px solid var(--border);
+}
+.pagination { display: flex; flex-wrap: wrap; gap: 6px; }
+.page-link {
+    min-width: 36px; padding: 7px 11px; border-radius: 9px;
+    border: 1px solid var(--border); background: #fff; color: var(--text);
+    text-align: center; text-decoration: none; font-size: 14px;
+}
+.page-link:hover { background: #f3f6f9; }
+.page-link.active { background: var(--primary); border-color: var(--primary); color: #fff; font-weight: 600; }
+.page-link.disabled { opacity: .45; pointer-events: none; }
+
+@media (max-width: 768px) {
+    .toolbar .form-control, .toolbar .btn { width: 100%; }
+    .aksi { flex-direction: column; align-items: stretch; }
+}
